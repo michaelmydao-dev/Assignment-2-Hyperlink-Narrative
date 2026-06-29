@@ -1,5 +1,148 @@
 /* styles.css */
 
-* {
-	font-family: Arial;
+:root{
+	font-family: "tahoma", sans-serif;
+	background-color: rgb(255, 255, 255);
+	color:black;
+}
+
+h1{
+	font-family: "tahoma", sans-serif;
+	font-weight: 400;
+	font-style: normal;
+}
+
+.red{
+	color:red;
+}
+a {
+	color:green;
+	font-weight: bold;
+	Text-decoration: shadow: 1px 1px 2px black;
+	
+	
+}
+
+.intro {
+    margin-left: 55%;
+	text-align: left;
+	position: absolute;
+    top: 200px;
+    right: 10px;
+    width: 250px;
+}
+.no-border{
+	border:none;
+}
+
+a:hover{
+	color:blue;
+	
+}
+
+.icon {
+    width: 50px;
+    height: auto;
+	margin: 350px;
+}
+
+.icon2 {
+	width: 50px;
+	height: auto;
+	margin: 100px;
+
+
+    position: absolute;
+    top: 100px;
+    right: 250px;
+}
+.icon3 {
+	width: 125px;
+	height: auto;
+	margin: 1000px;
+	right: 400px;
+	z-index:9999;
+}
+
+.overlayText {
+    position: absolute;
+    top: 50%;
+    left: 900px;
+    transform: translate(-50%, -50%);
+
+    z-index: 10000;
+
+    color: rgb(15, 211, 255);
+    font-size: 28px;
+    font-family: Tahoma, sans-serif;
+    text-align: center;
+}
+
+
+.notoverlayText {
+    position: absolute;
+    top: 60%;
+    left: 900px;
+    transform: translate(-50%, -50%);
+
+    z-index: 10000;
+
+    color: rgb(255, 0, 76);
+    font-size: 28px;
+    font-family: Tahoma, sans-serif;
+    text-align: center;
+}
+
+
+.adspace {
+	width: 125px;
+	height: auto;
+	position: absolute;
+	top: 300px;
+	right: 400px;
+
+	z-index:9999;
+}
+
+html, body{
+	margin:0;
+	width: 100%;
+	height: 100%;
+}
+
+.lastimage {
+    width: 500px;
+	height: auto;
+	position: absolute;
+	top: 300px;
+	right: 500px;
+
+	z-index:9999;
+}
+
+.centerImage {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+	z-index: 10;
+
+    width: 600px; /* change size */
+    height: auto;
+}
+
+.finalimage {
+    position: absolute;
+  
+    width: 1200px; /* change size */
+    height: auto;
+}
+
+
+body {
+    background-image: url("../img/windowsbg2.png");
+    background-size: co;
+    background-position: center;
+    background-repeat: no-repeat;
 }
